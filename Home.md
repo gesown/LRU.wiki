@@ -1,11 +1,12 @@
-Least recently used (LRU) caches take many forms.  This project implements an LRU cache using three object arrays:  
-* The Key array
-* The Item array
+Least recently used (LRU) caches take many forms.  Rather than implementing .Net specific namespaces this project implements an LRU cache using three object arrays:  
+* A Key array
+* An Item array
 * A timestamp array
+to enable ready implementation in other contexts.
 
 Each array contains an identical number of elements null initialized to the requested  
 count. Through a static Façade class, the generically typed static "Set" method adds  
-an item to either the next available location in the Item array or by replacing the  
+an item to either the next available location in the Item array or replaces the  
 one with the earliest timestamp.
 
 The companion "Get" method, also generically typed and static, functions using a switch  
@@ -19,7 +20,7 @@ the count of CacheLocationsUsed.
 
 For support of readability, maintainability and testability, the solution employs classes implemented
 using interfaces to instantiate objects through the façade and a factory class.  The Model and Factory 
-classes instantiate with the Façade 
+objects instantiate through the Façade. 
 
 The solution includes initial randomization and unit tests.  Running the program shows the results
 generated using a random number of KeyValue pairs ranging from 100 to 1000 exercising a cache
