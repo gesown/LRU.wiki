@@ -1,0 +1,4 @@
+Using key/value pairs consisting of Guid's and security objects might be used to improve performance of systems having 
+frequent authentication activity.  Encryption of the values using the hash of the keys would add another layer of protection.
+
+A similar approach could be employed to manage session objects for web communications.
