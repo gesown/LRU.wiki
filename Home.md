@@ -1,5 +1,4 @@
-Least recently used (LRU) caches take many forms.  
-This project implements an LRU cache using three object arrays:  
+Least recently used (LRU) caches take many forms.  This project implements an LRU cache using three object arrays:  
 * The Key array
 * The Item array
 * A timestamp array
